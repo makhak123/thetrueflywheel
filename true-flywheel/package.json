@@ -1,0 +1,43 @@
+{
+  "name": "true-flywheel",
+  "version": "1.0.0",
+  "description": "Automated buyback bot using Bags creator rewards - Claim fees and automatically buy back your token",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "claim": "ts-node src/claim.ts",
+    "buyback": "ts-node src/buyback.ts",
+    "flywheel": "ts-node src/flywheel.ts",
+    "check": "ts-node src/check-rewards.ts"
+  },
+  "keywords": [
+    "solana",
+    "bags",
+    "buyback",
+    "creator-rewards",
+    "flywheel",
+    "defi",
+    "token"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@bagsfm/bags-sdk": "^0.1.0",
+    "@solana/web3.js": "^1.95.0",
+    "bs58": "^6.0.0",
+    "chalk": "^5.3.0",
+    "cron": "^3.1.7",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/cron": "^2.4.0",
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
